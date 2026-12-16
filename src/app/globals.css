@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #fff8f0;
+  --color-blush: #f9d5e5;
+  --color-blush-deep: #f4a9c8;
+  --color-lavender: #ece1fb;
+  --color-lavender-deep: #9b7bd0;
+  --color-plum: #4a3566;
+
+  --font-sans: var(--font-poppins);
+  --font-script: var(--font-dancing);
+
+  --animate-spin-slow: spin 40s linear infinite;
+  --animate-float: float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-plum);
+}
+
+html {
+  scroll-behavior: smooth;
+}
